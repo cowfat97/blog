@@ -12,7 +12,10 @@ hide:
 
 # Hi, I'm how.
 
-我关注大模型、智能体与具身智能，在这里记录学习和实验。
+**AI 工程实践者｜独立内容创作者**
+
+我是一名软件工程师，目前关注 AI 应用开发领域。<br>
+持续学习，稳步推进自己的规划，一边打磨技术，一边寻找属于自己的节奏。
 
 [浏览全部 {{ note_count }} 篇笔记 :material-arrow-right:](文章/index.md){ .md-button .md-button--primary }
 [了解我](about.md){ .md-button }
