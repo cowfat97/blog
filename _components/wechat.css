@@ -6,32 +6,27 @@
   text-align: center;
 }
 .qr-card {
-  background: rgba(0,137,123,0.04);
-  border: 1px solid rgba(0,137,123,0.12);
-  border-radius: 16px;
-  padding: 3rem 2rem;
-  max-width: 400px;
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: .6rem;
+  padding: clamp(1rem, 5vw, 2rem);
+  width: min(100%, 20rem);
+  min-width: 0;
 }
-[data-md-color-scheme="slate"] .qr-card {
-  background: #1c2128;
-  border-color: rgba(255,255,255,0.06);
+.md-typeset .qr-card h1 {
+  margin: .5rem 0;
+  font-size: clamp(1.55rem, 3vw, 1.9rem);
 }
-.qr-card h1 {
-  margin: 0 0 0.5rem;
-  font-size: 1.6rem;
-}
-.qr-card p.sub {
-  color: var(--md-default-fg-color--light);
-  font-size: 0.9rem;
-  margin: 0 0 2rem;
+.qr-card p.sub, .qr-card p.hint {
+  color: var(--site-muted);
+  font-size: .78rem;
+  margin: 0;
 }
 .qr-card img {
-  border-radius: 12px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
-  margin-bottom: 1rem;
-}
-.qr-card p.hint {
-  color: var(--md-default-fg-color--lighter);
-  font-size: 0.82rem;
-  margin: 0;
+  display: block;
+  height: auto;
+  max-width: 100%;
+  margin: 1.4rem auto;
+  background: #fff;
+  border-radius: .35rem;
 }
