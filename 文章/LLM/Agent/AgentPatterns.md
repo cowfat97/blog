@@ -1,3 +1,13 @@
+---
+project: Agent
+category: Architecture
+type: Theory
+tags:
+- ReAct
+- Multi-Agent
+- 任务规划
+- 工具调用
+---
 # Agent 五种模式
 
 ## 模式概览

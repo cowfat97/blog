@@ -1,3 +1,11 @@
+---
+project: Agent
+category: Tool
+type: Theory
+tags:
+- Function Calling
+- 工具调用
+---
 # Function Call
 
 ## 为什么需要 Function Call？

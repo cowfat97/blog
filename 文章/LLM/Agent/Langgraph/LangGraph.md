@@ -1,3 +1,13 @@
+---
+project: Agent
+category: Architecture
+type: Theory
+tags:
+- LangGraph
+- LangChain
+- 工作流
+- ReAct
+---
 # LangGraph
 
 LangChain 做不了的，LangGraph 做——循环、条件分支、状态持久化。

@@ -1,3 +1,12 @@
+---
+project: Agent
+category: Architecture
+type: Theory
+tags:
+- 工具调用
+- 任务规划
+- 记忆机制
+---
 # 为什么需要 Agent？
 
 Agent 是为了解决 LLM 的瓶颈。

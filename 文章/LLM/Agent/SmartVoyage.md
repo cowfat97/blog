@@ -1,3 +1,13 @@
+---
+project: Agent
+category: Architecture
+type: Practice
+tags:
+- A2A
+- MCP
+- Multi-Agent
+- 意图识别
+---
 # SmartVoyage — 基于 A2A + MCP 的旅行智能助手
 
 ## 项目架构

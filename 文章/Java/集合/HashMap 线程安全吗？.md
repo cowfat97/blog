@@ -1,3 +1,13 @@
+---
+project: Archive
+category: Java
+type: Theory
+tags:
+- HashMap
+- 集合
+- 线程安全
+- 多线程
+---
 
 # HashMap线程安全吗？
 

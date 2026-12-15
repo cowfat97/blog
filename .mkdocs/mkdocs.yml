@@ -64,6 +64,7 @@ theme:
 extra_css:
   - _components/wechat.css
   - _components/site.css
+  - _components/taxonomy.css
 
 extra_javascript:
   - _components/catalog.js
@@ -102,4 +103,5 @@ nav:
   - 首页: index.md
   - 笔记: 文章/index.md
   - 专题: 专题/index.md
+  - 标签: 标签/index.md
   - 关于: about.md

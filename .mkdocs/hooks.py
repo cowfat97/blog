@@ -1,7 +1,9 @@
 """Public site generation. Design: REFACTOR.md."""
 from __future__ import annotations
 
-import html
+from collections import Counter
+from html import escape
+from urllib.parse import urlencode
 from html.parser import HTMLParser
 import json
 import re
@@ -11,10 +13,11 @@ from pathlib import Path
 import yaml
 import markdown as markdown_parser
 from mkdocs.structure.files import File
+from mkdocs.utils import get_relative_url
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGE_ROOTS = {'文章', '专题'}
-ROOT_PAGES = {'index.md', 'about.md', '公众号.md'}
+ROOT_PAGES = {'标签/index.md', 'index.md', 'about.md', '公众号.md'}
 INTERNAL = {'CLAUDE.md', 'AGENTS.md', 'README.md'}
 ASSETS = {'.css', '.js', '.jpg', '.jpeg', '.png', '.svg', '.webp', '.gif', '.ico', '.avif'}
 _records = []
@@ -58,13 +61,102 @@ def plain_text(body):
     return re.sub(r'\s+', ' ', ' '.join(parser.parts).replace('[TOC]', '')).strip()
 
 
+PROJECTS = {
+    'Model': {'Inference': '推理', 'Training': '训练'},
+    'Agent': {'Architecture': '架构', 'Memory': '记忆', 'Tool': '工具',
+              'Planning': '规划', 'Evaluation': '评估'},
+    'Embodied': {'Perception': '感知', 'Planning': '规划', 'Control': '控制', 'Simulation': '仿真'},
+    'Archive': {item: item for item in ('Java', '数据库', '中间件', '计算机基础', '个人思考')},
+}
+TYPES = {'Theory': '原理', 'Tutorial': '教程', 'Experiment': '实验',
+         'Practice': '实践', 'Reading': '阅读', 'Insight': '思考'}
+
+
+def taxonomy(meta, path):
+    folder = Path(path).parts[1]
+    legacy = '思考' if folder == 'Ideas' else folder
+    project, category, kind = (meta.get(key) for key in ('project', 'category', 'type'))
+    tags = meta.get('tags', [])
+    if not isinstance(tags, list) or not all(isinstance(t, str) and t.strip() == t and t for t in tags):
+        raise ValueError(f'{path}: tags 应为非空字符串列表')
+    if any(key in meta for key in ('project', 'category', 'type')):
+        if project not in PROJECTS or category not in PROJECTS[project] or kind not in TYPES:
+            raise ValueError(f'{path}: 项目、分类或文章类型不匹配')
+        if not 2 <= len(tags) <= 5 or len(set(t.casefold() for t in tags)) != len(tags):
+            raise ValueError(f'{path}: 每篇文章需 2 至 5 个不重复的标签')
+    return dict(project=project or '', category=category or legacy, type=kind or '',
+                tags=tags, legacy_category=legacy)
+
+
+def related(record, records):
+    tags = set(record['tags'])
+    candidates = [row for row in records if row['path'] != record['path']
+                  and row['has_content'] and tags.intersection(row['tags'])]
+    return sorted(candidates, key=lambda row: (
+        -len(tags.intersection(row['tags'])), row['project'] != record['project'],
+        row['category'] != record['category'], row['title'].casefold(), row['path']))[:3]
+
+
+def tag_directory(records):
+    counts = Counter(tag for row in records for tag in row['tags'])
+    groups = [('常用标签', 3, None), ('更多标签', 1, 3)]
+    parts = [f'<div class="tag-directory"><p>{len(counts)} 个标签 · {len(records)} 篇笔记</p>']
+    for title, low, high in groups:
+        names = [t for t, n in counts.items() if n >= low and (high is None or n < high)]
+        if not names:
+            continue
+        parts.append(f'<h2>{title}</h2><div class="tag-list">')
+        for tag in sorted(names, key=lambda t: (-counts[t], t.casefold())):
+            parts.append(f'<a href="../文章/?{urlencode({"tag": tag})}">{escape(tag)}'
+                         f' <span>{counts[tag]}</span></a>')
+        parts.append('</div>')
+    return ''.join(parts) + '</div>'
+
+
+def on_page_content(html, page, config, files):
+    path = page.file.src_uri
+    if path == '标签/index.md':
+        return html.replace('<p>{{ tag_directory }}</p>', tag_directory(_records))
+    record = next((r for r in _records if r['path'] == path), None)
+    if not record or not record['project']:
+        return html
+    project, category = record['project'], record['category']
+    library = get_relative_url('文章/', page.url)
+    filters = [('project', project, project), ('category', category, PROJECTS[project][category]),
+               ('type', record['type'], TYPES[record['type']])]
+    links = []
+    for key, value, label in filters:
+        params = {key: value}
+        if key == 'category':
+            params['project'] = project
+        links.append(f'<a href="{library}?{escape(urlencode(params))}">{escape(label)}</a>')
+    tags = ''.join(f'<a href="{library}?{urlencode({"tag": t})}">#{escape(t)}</a>' for t in record['tags'])
+    meta = ('<nav class="article-meta" aria-label="文章分类和标签"><div>' +
+            ' / '.join(links) + f'</div><div class="tag-list">{tags}</div></nav>')
+    if not record['has_content']:
+        html += '<p>正文待补。</p>'
+    title_end = html.find('</h1>')
+    if title_end >= 0:
+        pos = title_end + len('</h1>')
+        html = html[:pos] + meta + html[pos:]
+    else:
+        html = meta + html
+    suggestions = related(record, _records)
+    if not suggestions:
+        return html
+    items = ''.join(f'<li><a href="{escape(get_relative_url(row["url"], page.url))}">'
+                    f'{escape(row["title"])}</a></li>' for row in suggestions)
+    return html + f'<aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul>{items}</ul></aside>'
+
+
 def make_record(path, text, url):
     meta, body = split_content(text)
     heading = re.search(r'^#\s+(.+)$', body, flags=re.M)
     title = plain_text(str(meta.get('title') or (heading.group(1) if heading else Path(path).stem)))
     content = plain_text(body)
     summary = str(meta.get('description') or meta.get('summary') or content.removeprefix(title).strip()[:140] or '打开笔记查看内容。')
-    return {'title': title, 'summary': summary, 'category': {'Ideas': '思考'}.get(Path(path).parts[1], Path(path).parts[1]),
+    return {'title': title, 'summary': summary, **taxonomy(meta, path),
+            'has_content': bool(body.strip()),
             'url': url, 'text': content, 'path': path}
 
 
@@ -93,7 +185,7 @@ def on_config(config):
             paths.append(rel)
     config['nav'] = [
         {'首页': 'index.md'}, {'笔记': _nav_tree(paths, Path('文章'))},
-        {'专题': '专题/index.md'}, {'关于': 'about.md'},
+        {'专题': '专题/index.md'}, {'标签': '标签/index.md'}, {'关于': 'about.md'},
     ]
     return config
 
@@ -119,10 +211,10 @@ def on_files(files, config):
 def cards(records):
     out = []
     for record in records:
-        href = html.escape(record['url'], quote=True)
-        out.append(f'<article class="note-card"><span class="eyebrow">{html.escape(record["category"])}</span>'
-                   f'<h3><a href="{href}">{html.escape(record["title"])}</a></h3>'
-                   f'<p>{html.escape(record["summary"])}</p></article>')
+        href = escape(record['url'], quote=True)
+        out.append(f'<article class="note-card"><span class="eyebrow">{escape(record.get("project") or record["category"])}</span>'
+                   f'<h3><a href="{href}">{escape(record["title"])}</a></h3>'
+                   f'<p>{escape(record["summary"])}</p></article>')
     return '<div class="note-grid">' + ''.join(out) + '</div>'
 
 

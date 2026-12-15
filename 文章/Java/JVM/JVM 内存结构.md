@@ -1,3 +1,11 @@
+---
+project: Archive
+category: Java
+type: Theory
+tags:
+- JVM
+- 内存结构
+---
 # JVM 内存结构
 
 [TOC]

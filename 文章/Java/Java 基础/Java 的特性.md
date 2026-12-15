@@ -1,3 +1,11 @@
+---
+project: Archive
+category: Java
+type: Theory
+tags:
+- 面向对象
+- JVM
+---
 ## Java的特点
 Java是由C演变而来，相对C语言：
 ### Java是面向对象的语言，C是面向过程的语言

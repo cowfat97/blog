@@ -5,23 +5,24 @@ hide:
   - navigation
 ---
 
-<span class="eyebrow">EXPLORE THE NOTES</span>
+<span class="eyebrow">NOTES</span>
 
-# 从一个问题，找到一篇笔记。
+# 笔记库
 
-搜索标题与正文，或[沿着专题阅读](../专题/index.md)。
+[浏览全部标签](../标签/index.md) · [按专题阅读](../专题/index.md)
 
 <div id="notes-catalog" class="notes-catalog" aria-label="笔记检索">
   <form class="catalog-search" role="search">
-    <label for="notes-query" class="visually-hidden">搜索笔记标题或正文</label>
-    <input id="notes-query" name="query" type="search" placeholder="搜索标题或正文，多个关键词用空格分隔" autocomplete="off">
+    <label for="notes-query" class="visually-hidden">搜索笔记标题、正文或标签</label>
+    <input id="notes-query" name="query" type="search" placeholder="搜索标题、正文或标签" autocomplete="off">
     <button type="submit">搜索</button>
   </form>
+  <div id="notes-filters" class="catalog-filters" role="group" aria-label="筛选笔记"></div>
   <div class="catalog-toolbar">
-    <div id="notes-filters" class="catalog-filters" role="group" aria-label="按领域筛选"></div>
+    <p id="notes-status" tabindex="-1" role="status" aria-live="polite">正在加载笔记索引…</p>
+    <button type="button" id="notes-reset" hidden>清除筛选</button>
     <label class="catalog-sort">排序 <select id="notes-sort"><option value="title">标题顺序</option><option value="relevance">相关度优先</option></select></label>
   </div>
-  <p id="notes-status" tabindex="-1" role="status" aria-live="polite">正在加载笔记索引…</p>
   <div id="notes-results" class="catalog-results"></div>
   <nav id="notes-pagination" class="catalog-pagination" aria-label="笔记分页"></nav>
 </div>

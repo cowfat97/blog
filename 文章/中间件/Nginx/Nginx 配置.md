@@ -1,3 +1,11 @@
+---
+project: Archive
+category: 中间件
+type: Tutorial
+tags:
+- Nginx
+- 服务配置
+---
 # Nginx 配置
 
 ````xml

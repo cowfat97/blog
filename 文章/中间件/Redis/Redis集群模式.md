@@ -1,3 +1,12 @@
+---
+project: Archive
+category: 中间件
+type: Tutorial
+tags:
+- Redis
+- 集群
+- 高可用
+---
 # Redis 集群模式
 
 [Toc]

@@ -1,3 +1,12 @@
+---
+project: Agent
+category: Evaluation
+type: Theory
+tags:
+- RAG
+- 检索评估
+- RAGAS
+---
 # RAG 评估
 
 RAG 系统，搞清楚三件事就够了：

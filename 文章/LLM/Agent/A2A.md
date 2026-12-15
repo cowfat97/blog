@@ -1,3 +1,12 @@
+---
+project: Agent
+category: Architecture
+type: Theory
+tags:
+- A2A
+- Multi-Agent
+- MCP
+---
 # A2A（Agent-to-Agent Protocol）
 
 ## 什么是 A2A

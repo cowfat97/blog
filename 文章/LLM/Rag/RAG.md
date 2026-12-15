@@ -1,3 +1,12 @@
+---
+project: Agent
+category: Memory
+type: Theory
+tags:
+- RAG
+- 知识库问答
+- 向量检索
+---
 # 为什么会有RAG？
 
 ## LLM 的三大局限

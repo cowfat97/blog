@@ -1,3 +1,12 @@
+---
+project: Agent
+category: Tool
+type: Theory
+tags:
+- MCP
+- 工具调用
+- Function Calling
+---
 # MCP（Model Context Protocol）
 
 ## 背景

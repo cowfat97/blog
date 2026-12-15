@@ -1,3 +1,12 @@
+---
+project: Archive
+category: 数据库
+type: Tutorial
+tags:
+- PostgreSQL
+- pgvector
+- 向量检索
+---
 # PostgreSQL
 
 ## What — 是什么
