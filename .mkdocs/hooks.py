@@ -149,10 +149,14 @@ def on_page_content(html, page, config, files):
     return html + f'<aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul>{items}</ul></aside>'
 
 
+def note_title(path, meta, body):
+    heading = re.search(r'^#\s+(.+)$', body, flags=re.M)
+    return plain_text(str(meta.get('title') or (heading.group(1) if heading else Path(path).stem)))
+
+
 def make_record(path, text, url):
     meta, body = split_content(text)
-    heading = re.search(r'^#\s+(.+)$', body, flags=re.M)
-    title = plain_text(str(meta.get('title') or (heading.group(1) if heading else Path(path).stem)))
+    title = note_title(path, meta, body)
     content = plain_text(body)
     summary = str(meta.get('description') or meta.get('summary') or content.removeprefix(title).strip()[:140] or '打开笔记查看内容。')
     return {'title': title, 'summary': summary, **taxonomy(meta, path),
@@ -160,31 +164,46 @@ def make_record(path, text, url):
             'url': url, 'text': content, 'path': path}
 
 
-def _nav_tree(paths, parent):
-    pages, folders = [], {}
-    for path in paths:
-        rest = Path(path).relative_to(parent)
-        if len(rest.parts) == 1:
-            if rest.name != 'index.md':
-                pages.append({rest.stem: path})
+def _nav_tree():
+    result = []
+    groups = {}
+    for file in sorted((ROOT / '文章').rglob('*.md')):
+        path = file.relative_to(ROOT).as_posix()
+        text = file.read_text(encoding='utf-8')
+        if not is_public(path, text):
+            continue
+        if path == '文章/index.md':
+            result.append(path)
+            continue
+        meta, body = split_content(text)
+        fields = taxonomy(meta, path)
+        project = fields['project'] or 'Archive'
+        category = fields['category']
+        if not fields['project']:
+            category = {'思考': '个人思考', '408': '计算机基础'}.get(category, category)
+            if category not in PROJECTS['Archive']:
+                category = '未分类'
+        pages = groups.setdefault((project, category), [])
+        if file.name == 'index.md':
+            pages.insert(0, path)
         else:
-            folders.setdefault(rest.parts[0], []).append(path)
-    result = [str(Path(parent) / 'index.md')] if str(Path(parent) / 'index.md') in paths else []
-    result += pages
-    order = {'Java': 0, 'LLM': 1, '中间件': 2, '数据库': 3, '408': 4, '软考': 5, 'Ideas': 6}
-    for folder, members in sorted(folders.items(), key=lambda item: (order.get(item[0], 99), item[0])):
-        result.append({{'Rag': 'RAG', 'Mysql': 'MySQL', 'Ideas': '思考'}.get(folder, folder): _nav_tree(members, Path(parent) / folder)})
+            title = re.sub(r'^\d+\.\d+[a-z]?[_ ]+', '', note_title(path, meta, body))
+            pages.append({str(title): path})
+
+    for project, categories in PROJECTS.items():
+        labels = dict(categories)
+        if project == 'Archive':
+            labels['未分类'] = '未分类'
+        sections = [{label: groups[project, key]} for key, label in labels.items()
+                    if (project, key) in groups]
+        if sections:
+            result.append({project: sections})
     return result
 
 
 def on_config(config):
-    paths = []
-    for file in sorted((ROOT / '文章').rglob('*.md')):
-        rel = file.relative_to(ROOT).as_posix()
-        if is_public(rel, file.read_text(encoding='utf-8')):
-            paths.append(rel)
     config['nav'] = [
-        {'首页': 'index.md'}, {'笔记': _nav_tree(paths, Path('文章'))},
+        {'首页': 'index.md'}, {'笔记': _nav_tree()},
         {'专题': '专题/index.md'}, {'标签': '标签/index.md'}, {'关于': 'about.md'},
     ]
     return config

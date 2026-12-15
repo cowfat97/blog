@@ -2,7 +2,6 @@
 title: 笔记库
 hide:
   - toc
-  - navigation
 ---
 
 <span class="eyebrow">NOTES</span>
