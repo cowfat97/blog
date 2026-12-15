@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5368,6 +5389,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5559,7 +5607,7 @@
   
 
 
-<h1 id="t5">T5模型的详细介绍</h1>
+<h1 id="t5">T5模型的详细介绍</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Model">Model</a> / <a href="../../../../文章/?category=Training&amp;project=Model">训练</a> / <a href="../../../../文章/?type=Theory">原理</a></div><div class="tag-list"><a href="../../../../文章/?tag=T5">#T5</a><a href="../../../../文章/?tag=Transformer">#Transformer</a><a href="../../../../文章/?tag=%E9%A2%84%E8%AE%AD%E7%BB%83">#预训练</a></div></nav>
 <p>T5 由谷歌的 Raffel 等人于 2020年7月提出，相关论文为“Exploring the Limits of <strong>Transfer</strong> Learning with a Unified <strong>Text-to-Text Transformer</strong>”. 该模型的目的为构建任务统一框架：将所有NLP任务都视为文本转换任务。</p>
 <p>比如英德翻译，只需将训练数据集的输入部分前加上“translate English to German（给我从英语翻译成德语）” 就行。假设需要翻译\&#34;That is good\&#34;，那么先转换成 \&#34;translate English to German：That is good.\&#34; 输入模型，之后就可以直接输出德语翻译 “Das ist gut.”。 对于需要输出连续值的 STS-B（文本语义相似度任务）， 也是直接输出文本。</p>
 <p>通过这样的方式就能将 NLP 任务都转换成 Text-to-Text 形式，也就可以<strong>用同样的模型，同样的损失函数，同样的训练过程，同样的解码过程来完成所有 NLP 任务。</strong></p>
@@ -5580,13 +5628,16 @@
 <p>多任务预训练：除了使用大规模数据进行无监督预训练，T5模型还可以利用不同任务的标注数据进行有监督的多任务预训练，例如SQuAD问答和机器翻译等任务。</p>
 <h4 id="encoder-decoder">encoder-decoder模型总结</h4>
 <p>优点：T5模型可以处理多种NLP任务，并且可以通过微调来适应不同的应用场景，具有良好的可扩展性；相比其他语言生成模型（如GPT-2、GPT3等），T5模型的参数数量相对较少，训练速度更快，且可以在相对较小的数据集上进行训练</p>
-<p>缺点：由于T5模型使用了大量的Transformer结构，在训练时需要大量的计算资源和时间</p>
+<p>缺点：由于T5模型使用了大量的Transformer结构，在训练时需要大量的计算资源和时间</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../1.2b_BERT%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D/">BERT详细介绍</a></li><li><a href="../1.2d_GPT%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D/">GPT详细介绍</a></li><li><a href="../1.1_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%9F%BA%E7%A1%80/">1.1 大模型基础</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

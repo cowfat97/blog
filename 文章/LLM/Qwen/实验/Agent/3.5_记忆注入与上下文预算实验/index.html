@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5742,6 +5763,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../../about/" class="md-nav__link">
         
   
@@ -6339,7 +6387,7 @@
   
 
 
-<h1 id="agent">Agent 记忆注入与上下文预算实验</h1>
+<h1 id="agent">Agent 记忆注入与上下文预算实验</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../../../文章/?project=Agent">Agent</a> / <a href="../../../../../../文章/?category=Memory&amp;project=Agent">记忆</a> / <a href="../../../../../../文章/?type=Experiment">实验</a></div><div class="tag-list"><a href="../../../../../../文章/?tag=%E8%AE%B0%E5%BF%86%E6%B3%A8%E5%85%A5">#记忆注入</a><a href="../../../../../../文章/?tag=%E4%B8%8A%E4%B8%8B%E6%96%87%E9%A2%84%E7%AE%97">#上下文预算</a><a href="../../../../../../文章/?tag=Context+Engineering">#Context Engineering</a></div></nav>
 <h2 id="_1">实验背景</h2>
 <p>记忆库可以长期保存大量对话、事实、偏好、决定、事件、文档摘要和任务状态，但模型每次只能看到本轮请求中实际注入的内容。</p>
 <p>因此，记忆系统不能只解决“存了什么”，还必须解决：</p>
@@ -6877,13 +6925,16 @@ artifact 存储
 </code></pre></div>
 <p>后续综合实验需要把最近对话、工具结果、记忆、上传内容和 checkpoint 同时放入一个全局预算中，验证它们之间的动态分配。</p>
 <h2 id="_28">当前阶段</h2>
-<p>当前仅完成实验设计，尚未修改 <code>vllm_chat.py</code>，也尚未运行实验。</p>
+<p>当前仅完成实验设计，尚未修改 <code>vllm_chat.py</code>，也尚未运行实验。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../3.1_%E4%B8%8A%E4%B8%8B%E6%96%87%E6%9E%84%E5%BB%BA%E4%B8%8E%E8%AF%AD%E8%A8%80%E5%AE%9E%E9%AA%8C/">Agent 上下文构建与语言实验</a></li><li><a href="../../1.6_%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%AE%9E%E9%AA%8C/">上下文管理实验</a></li><li><a href="../../1.5_%E8%AE%B0%E5%BF%86%E5%8E%8B%E7%BC%A9%E5%AE%9E%E9%AA%8C/">记忆压缩实验</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

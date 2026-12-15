@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5723,6 +5744,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -6269,7 +6317,7 @@
   
 
 
-<h1 id="_1">微调零基础入门</h1>
+<h1 id="_1">微调零基础入门</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Model">Model</a> / <a href="../../../../文章/?category=Training&amp;project=Model">训练</a> / <a href="../../../../文章/?type=Tutorial">教程</a></div><div class="tag-list"><a href="../../../../文章/?tag=%E5%BE%AE%E8%B0%83">#微调</a><a href="../../../../文章/?tag=LoRA">#LoRA</a><a href="../../../../文章/?tag=%E5%85%A8%E9%87%8F%E5%BE%AE%E8%B0%83">#全量微调</a><a href="../../../../文章/?tag=%E5%8F%82%E6%95%B0%E9%AB%98%E6%95%88%E5%BE%AE%E8%B0%83">#参数高效微调</a></div></nav>
 <h2 id="_2">一、模型到底是什么</h2>
 <p>你用过 ChatGPT、通义千问——它们能回答你的问题。这些东西叫<strong>大语言模型（LLM）</strong>。</p>
 <p>拆开看：模型 = <strong>一个超级大的数学函数</strong>。</p>
@@ -6598,13 +6646,16 @@ A 有 4096×8=32K + B 有 8×4096=32K = 64K 参数 vs 直接改要 1600 万参�
 <h3 id="_18">"微调完就能上线了"</h3>
 <p>微调只是调了参数。你还需要测试、转换格式、部署服务。微调是流程的第一步，不是最后一步。</p>
 <h3 id="_19">"所有参数都能微调"</h3>
-<p>用 LoRA/QLoRA 时，大部分参数是冻结的。只有一小部分（0.1%~1%）在训练。这不是缺点——这正是它高效的原因。</p>
+<p>用 LoRA/QLoRA 时，大部分参数是冻结的。只有一小部分（0.1%~1%）在训练。这不是缺点——这正是它高效的原因。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/1.2d_GPT%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D/">GPT详细介绍</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

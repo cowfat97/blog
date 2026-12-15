@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5709,6 +5730,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../../about/" class="md-nav__link">
         
   
@@ -6273,7 +6321,7 @@
   
 
 
-<h1 id="agent">Agent 统一工具输出与上下文预算实验</h1>
+<h1 id="agent">Agent 统一工具输出与上下文预算实验</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../../../文章/?project=Agent">Agent</a> / <a href="../../../../../../文章/?category=Tool&amp;project=Agent">工具</a> / <a href="../../../../../../文章/?type=Experiment">实验</a></div><div class="tag-list"><a href="../../../../../../文章/?tag=%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8">#工具调用</a><a href="../../../../../../文章/?tag=%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA">#结构化输出</a><a href="../../../../../../文章/?tag=%E4%B8%8A%E4%B8%8B%E6%96%87%E9%A2%84%E7%AE%97">#上下文预算</a></div></nav>
 <h2 id="_1">实验背景</h2>
 <p>长链路任务中，工具会产生文本、数字、对象、数组、表格、日志、图片和文件等不同类型的结果。如果把所有结果直接转成文本并截取开头，虽然能避免上下文溢出，但存在以下问题：</p>
 <ul>
@@ -6762,13 +6810,16 @@ error
 <li>是否采用 D 组作为后续长链路任务的默认工具输出方案？</li>
 </ol>
 <h2 id="_16">当前阶段</h2>
-<p>当前仅完成实验设计，尚未改造 <code>vllm_chat.py</code>，也尚未运行实验。</p>
+<p>当前仅完成实验设计，尚未改造 <code>vllm_chat.py</code>，也尚未运行实验。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../../1.5_%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F%E6%8E%A7%E5%88%B6/">输出格式控制（Agent 场景）</a></li><li><a href="../3.2_%E5%B7%A5%E5%85%B7%E6%B2%99%E7%AE%B1%E5%AE%9E%E9%AA%8C/">Agent 工具沙箱实验</a></li><li><a href="../../../../Agent/FunctionCall/">Function Call</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

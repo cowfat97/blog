@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5368,6 +5389,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5559,7 +5607,7 @@
   
 
 
-<h1 id="qwen3">Qwen3 学习路线</h1>
+<h1 id="qwen3">Qwen3 学习路线</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Model">Model</a> / <a href="../../../../文章/?category=Inference&amp;project=Model">推理</a> / <a href="../../../../文章/?type=Tutorial">教程</a></div><div class="tag-list"><a href="../../../../文章/?tag=Qwen">#Qwen</a><a href="../../../../文章/?tag=%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2">#模型部署</a><a href="../../../../文章/?tag=%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF">#学习路线</a></div></nav>
 <p>从「学到哪」到「动手做什么」：Qwen3 的完整学习内容、建议顺序、部署选型。动手实验见文末索引。</p>
 <h2 id="1">1 全景：一个模型的一生</h2>
 <div class="highlight"><pre><span></span><code>预训练（厂商）→ 基座模型 → 后训练 SFT+RL（厂商）→ 指令版
@@ -5584,13 +5632,16 @@
 <li><strong>多模态</strong>：Qwen3-VL 看图理解</li>
 </ol>
 <h2 id="3">3 建议顺序</h2>
-<p>① Mac 上改采样参数 + 思考开关 + 多轮对话 → ② 学 tokenizer / 模板原理 → ③ 台式机 vLLM 部署 8B → ④ LoRA 微调 → ⑤ 评测验证（benchmark / 领域测试集对比微调前后） → ⑥ Agent 工具调用。</p>
+<p>① Mac 上改采样参数 + 思考开关 + 多轮对话 → ② 学 tokenizer / 模板原理 → ③ 台式机 vLLM 部署 8B → ④ LoRA 微调 → ⑤ 评测验证（benchmark / 领域测试集对比微调前后） → ⑥ Agent 工具调用。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../1.3_Qwen3%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B/">Qwen3 快速上手</a></li><li><a href="../2.1_vLLM%E5%AE%89%E8%A3%85%E4%B8%8E%E8%BF%90%E8%A1%8C/">vLLM 安装与运行</a></li><li><a href="../1.4_Qwen3%20%E5%8F%82%E6%95%B0%E6%B1%87%E6%80%BB/">Qwen3 参数汇总</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

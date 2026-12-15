@@ -51,6 +51,8 @@
     
       <link rel="stylesheet" href="_components/site.css">
     
+      <link rel="stylesheet" href="_components/taxonomy.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -76,7 +78,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#how" class="md-skip">
+        <a href="#hi-im-how" class="md-skip">
           跳转至
         </a>
       
@@ -285,6 +287,25 @@
   
   
     <li class="md-tabs__item">
+      <a href="%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
       <a href="about/" class="md-tabs__link">
         
   
@@ -415,7 +436,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        从这几篇开始
+        精选笔记
       
     </span>
   </a>
@@ -5330,6 +5351,33 @@
   
   
     <li class="md-nav__item">
+      <a href="%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="about/" class="md-nav__link">
         
   
@@ -5382,7 +5430,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        从这几篇开始
+        精选笔记
       
     </span>
   </a>
@@ -5432,27 +5480,63 @@
   
 
 
-<div class="home-intro">
-<p><img src="Pic/avatar.jpeg" class="home-avatar" alt="how 的头像" width="104" height="104"></p>
-<h1 id="how">how</h1>
-<p><a class="md-button md-button--primary" href="%E6%96%87%E7%AB%A0/">浏览笔记 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a>
+<!-- 设计：.mkdocs/REFACTOR.md -->
+<div class="blog-home">
+<div class="home-hero">
+<div class="home-copy">
+<h1 id="hi-im-how">Hi, I'm how.</h1>
+<p>我关注大模型、智能体与具身智能，在这里记录学习和实验。</p>
+<p><a class="md-button md-button--primary" href="%E6%96%87%E7%AB%A0/">浏览全部 80 篇笔记 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a>
 <a class="md-button" href="about/">了解我</a></p>
 </div>
-<div class="section-heading">
-<p><span class="eyebrow">START HERE</span></p>
-<h2 id="_1">从这几篇开始</h2>
+<div aria-hidden="true" class="home-portrait">
+<svg viewBox="0 0 360 220" fill="none" stroke="currentColor">
+  <g opacity=".46" transform="translate(180 110)">
+    <ellipse rx="174" ry="55" transform="rotate(-18)"/>
+    <ellipse rx="155" ry="74" transform="rotate(24)"/>
+    <circle r="104" stroke-dasharray="2 5"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="14.5" cy="164" r="4"/>
+    <circle cx="321.6" cy="173" r="5"/>
+    <circle cx="278" cy="75" r="3"/>
+  </g>
+</svg>
+<img src="Pic/avatar.jpeg" alt="" width="120" height="120">
 </div>
-<div class="note-grid"><article class="note-card"><span class="eyebrow">LLM</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Agent/Agent/">Agent：工具、记忆与规划</a></h3><p>从 LLM 的能力边界出发，理解 Agent 为什么需要工具、记忆与规划。</p></article><article class="note-card"><span class="eyebrow">LLM</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Rag/RAG/">RAG：从文档到检索</a></h3><p>理解知识库问答的基本链路，以及文档处理、向量检索与生成之间的关系。</p></article><article class="note-card"><span class="eyebrow">Java</span><h3><a href="%E6%96%87%E7%AB%A0/Java/JVM/JVM%20%E5%86%85%E5%AD%98%E7%BB%93%E6%9E%84/">JVM 内存结构</a></h3><p>梳理方法区、堆、栈、程序计数器和本地方法栈，建立内存结构的整体认识。</p></article></div>
-
-<div class="section-heading">
-<p><span class="eyebrow">RECENTLY MAINTAINED</span></p>
+</div>
+<nav aria-label="主要项目" class="home-projects">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88zM12 4.15 6.04 7.5 12 10.85l5.96-3.35zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-6.7l-6 3.37v6.71z"/></svg></span> <strong>Model</strong>
+<span class="model-paths"><a href="%E4%B8%93%E9%A2%98/#qwen">推理</a> <a href="%E4%B8%93%E9%A2%98/#training">训练</a></span></p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.5 15.5c0 1.11-.89 2-2 2s-2-.89-2-2 .9-2 2-2 2 .9 2 2m-9-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.89 2-2-.89-2-2-2M23 15v3c0 .55-.45 1-1 1h-1v1c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2v-1H2c-.55 0-1-.45-1-1v-3c0-.55.45-1 1-1h1c0-3.87 3.13-7 7-7h1V5.73c-.6-.34-1-.99-1-1.73 0-1.1.9-2 2-2s2 .9 2 2c0 .74-.4 1.39-1 1.73V7h1c3.87 0 7 3.13 7 7h1c.55 0 1 .45 1 1m-2 1h-2v-2c0-2.76-2.24-5-5-5h-4c-2.76 0-5 2.24-5 5v2H3v1h2v3h14v-3h2z"/></svg></span> <a href="%E4%B8%93%E9%A2%98/#agent">Agent</a>
+<span>智能体与工具调用</span></p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 19h4.6L2.62 8.64C2.23 8 2 7.29 2 6.5a3.999 3.999 0 0 1 7.87-1H14V3c0-1.1.9-2 2-2v2.59L17.59 2H22v2h-3.59L16 6.41v.18L18.41 9H22v2h-4.41L16 9.41V12a2 2 0 0 1-2-2V7.5H9.87c-.1.39-.26.76-.46 1.1l6 10.4H20a2 2 0 0 1 2 2v1H2v-1c0-1.1.9-2 2-2m3.91-9c-.56.32-1.21.5-1.91.5l4.91 8.5h2.19zM6 4.5a2 2 0 0 0-2 2c0 1.11.89 2 2 2s2-.89 2-2a2 2 0 0 0-2-2"/></svg></span> <strong>Embodied</strong>
+<span>具身智能 · 暂无公开笔记</span></p>
+</nav>
+<div class="home-heading">
+<h2 id="_1">精选笔记</h2>
+<p><a href="%E4%B8%93%E9%A2%98/">专题阅读 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a></p>
+</div>
+<div class="note-grid">
+<article class="note-card"><span class="eyebrow">Agent</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Agent/Agent/">Agent：工具、记忆与规划</a></h3><p>从 LLM 的能力边界出发，理解 Agent 为什么需要工具、记忆与规划。</p></article>
+<article class="note-card"><span class="eyebrow">Agent</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Rag/RAG/">RAG：从文档到检索</a></h3><p>理解知识库问答的基本链路，以及文档处理、向量检索与生成之间的关系。</p></article>
+<article class="note-card"><span class="eyebrow">Archive</span><h3><a href="%E6%96%87%E7%AB%A0/Java/JVM/JVM%20%E5%86%85%E5%AD%98%E7%BB%93%E6%9E%84/">JVM 内存结构</a></h3><p>梳理方法区、堆、栈、程序计数器和本地方法栈，建立内存结构的整体认识。</p></article>
+</div>
+<div class="home-recent">
+<div class="home-heading">
 <h2 id="_2">最近维护</h2>
-<p>按 Git 中的笔记变更顺序展示，不代表首次发表时间。</p>
+<p><a href="%E6%96%87%E7%AB%A0/">查看全部 <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg></span></a></p>
 </div>
-<div class="note-grid"><article class="note-card"><span class="eyebrow">LLM</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Qwen/%E5%AE%9E%E9%AA%8C/2.3_vLLM%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E6%80%A7%E8%83%BD%E5%AE%9E%E9%AA%8C/">vLLM 长上下文性能实验</a></h3><p>实验目的 验证上下文变长后，vLLM 的延迟、显存、KV Cache 和并发能力如何变化，并确定 4096 或 8192 哪个更适合作为默认 max-model-len 。 本实验不以“请求没有报错”为通过，而同时检查： 输入是否真的达到目标 Token 长度 请求在目标长度下能</p></article><article class="note-card"><span class="eyebrow">LLM</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.1_%E4%B8%8A%E4%B8%8B%E6%96%87%E6%9E%84%E5%BB%BA%E4%B8%8E%E8%AF%AD%E8%A8%80%E5%AE%9E%E9%AA%8C/">Agent 上下文构建与语言实验</a></h3><p>实验目标 性能实验回答“长上下文能不能高效运行”，本实验回答： 在有限的上下文窗口里，应该选择哪些信息、按照什么结构交给模型？ 重点验证： 模型本轮实际看到了什么 完整历史是否一定比短上下文更准确 早期事实被裁剪后如何恢复 无关历史是否会污染回答 模型是否容易忽略上下文中部的信息</p></article><article class="note-card"><span class="eyebrow">LLM</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.2_%E5%B7%A5%E5%85%B7%E6%B2%99%E7%AE%B1%E5%AE%9E%E9%AA%8C/">Agent 工具沙箱实验</a></h3><p>学习定位 本实验作为后续学习内容，暂不立即改造代码。 结构化输出只能约束模型生成的行动格式，不能保证工具调用安全。工具沙箱要解决的是： 即使模型选错工具、参数被污染或工具代码异常，也不能越过授权边界、破坏宿主环境或拖垮服务。 当前项目基线 当前链路： 用户输入 → Qwen3-4</p></article><article class="note-card"><span class="eyebrow">LLM</span><h3><a href="%E6%96%87%E7%AB%A0/LLM/Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.3_Checkpoint%E4%BB%BB%E5%8A%A1%E6%81%A2%E5%A4%8D%E5%AE%9E%E9%AA%8C/">Agent Checkpoint 任务恢复实验</a></h3><p>学习定位 本实验研究长链路任务如何拆分、保存进度并从中断处恢复。当前只设计实验，不立即改造 vllm_chat.py 。 会话记忆：保存“用户和模型聊过什么” Checkpoint：保存“任务执行到哪里、哪些结果已验证、下一步是什么” 实验目标 单轮达到行动上限后保存进度，而不是</p></article></div>
-
+<div class="note-grid">
+<article class="note-card"><span class="eyebrow">Archive</span><h3><a href="%E6%96%87%E7%AB%A0/408/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E6%A6%82%E8%BF%B0/">数据结构概述</a></h3><p>打开笔记查看内容。</p></article>
+<article class="note-card"><span class="eyebrow">Archive</span><h3><a href="%E6%96%87%E7%AB%A0/Ideas/%E4%B8%AA%E4%BA%BA%E6%96%B9%E6%B3%95%E8%AE%BA/">个人方法论</a></h3><p>全程都要做： 大量阅读 ——每一步都多找资料、多看文章，把脑子塞满信息。 1. 说清楚 这个东西是什么？为什么是这样？该怎么办？好好写下来、整理成清楚的文字。 2. 拉时间线 把事情按时间顺序排好，搞清楚前因后果和怎么一步步发展过来的。 3. 拆开要素 把这件事拆成几个关键部分，</p></article>
+<article class="note-card"><span class="eyebrow">Archive</span><h3><a href="%E6%96%87%E7%AB%A0/Java/JVM/JVM%20%E5%86%85%E5%AD%98%E7%BB%93%E6%9E%84/">JVM 内存结构</a></h3><p>方法区 堆内存区 栈内存 程序计数器 本地方法栈</p></article>
+<article class="note-card"><span class="eyebrow">Archive</span><h3><a href="%E6%96%87%E7%AB%A0/Java/Java%20%E5%9F%BA%E7%A1%80/Java%20%E7%9A%84%E7%89%B9%E6%80%A7/">Java 的特性</a></h3><p>Java的特点 Java是由C演变而来，相对C语言： Java是面向对象的语言，C是面向过程的语言 Java具有JVM JVM对内存进行统一管理使得JAVA变得更简单 Java具有可移植性 Java是编译语言 以字节码形式运行 Java是在JVM中运行 相同的代码 只要在相同的J</p></article>
+</div>
+</div>
 <div class="home-closing">
-<p>目前收录 80 篇笔记。<a href="%E6%96%87%E7%AB%A0/">浏览全部</a> · <a href="%E6%96%87%E7%AB%A0/Ideas/">个人思考</a> · <a href="https://github.com/cowfat97">GitHub</a> · <a href="%E5%85%AC%E4%BC%97%E5%8F%B7/">公众号</a></p>
+<p><a href="https://github.com/cowfat97">GitHub</a> · <a href="%E5%85%AC%E4%BC%97%E5%8F%B7/">公众号</a></p>
+</div>
 </div>
 
 

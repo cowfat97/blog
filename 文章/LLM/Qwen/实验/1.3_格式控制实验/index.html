@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5359,6 +5380,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../about/" class="md-nav__link">
         
   
@@ -5557,7 +5605,7 @@
   
 
 
-<h1 id="_1">格式控制实验</h1>
+<h1 id="_1">格式控制实验</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../../文章/?project=Model">Model</a> / <a href="../../../../../文章/?category=Inference&amp;project=Model">推理</a> / <a href="../../../../../文章/?type=Experiment">实验</a></div><div class="tag-list"><a href="../../../../../文章/?tag=%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA">#结构化输出</a><a href="../../../../../文章/?tag=%E7%BA%A6%E6%9D%9F%E8%A7%A3%E7%A0%81">#约束解码</a><a href="../../../../../文章/?tag=Outlines">#Outlines</a></div></nav>
 <p>配套 <a href="../../1.5_%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F%E6%8E%A7%E5%88%B6/">输出格式控制</a>。两个实验：先纯 Python 模拟掩码机制（0 依赖），再用 outlines 跑真实约束解码。</p>
 <h2 id="a0-5">实验 A：模拟掩码机制（0 依赖，5 分钟）</h2>
 <p>复现约束解码的核心一步——状态机把非法 token 的分数清零：</p>
@@ -5610,13 +5658,16 @@
 <li>不加约束：偶尔输出非 JSON（多余解释、字段错乱、尾逗号）</li>
 <li>加约束：5 次输出 100% 合法</li>
 </ul>
-<p>注意：outlines 对 transformers 版本有兼容要求，装的时候看报错提示。</p>
+<p>注意：outlines 对 transformers 版本有兼容要求，装的时候看报错提示。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../1.5_%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F%E6%8E%A7%E5%88%B6/">输出格式控制（Agent 场景）</a></li><li><a href="../2.1_vLLM%E6%94%B9%E9%80%A0%E5%AE%9E%E9%AA%8C/">vLLM 改造实验</a></li><li><a href="../2.4_vLLM%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA%E7%A8%B3%E5%AE%9A%E6%80%A7%E5%AE%9E%E9%AA%8C/">vLLM 结构化输出稳定性实验</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

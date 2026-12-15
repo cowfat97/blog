@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5655,6 +5676,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -6133,7 +6181,7 @@
   
 
 
-<h1 id="vllm">vLLM 安装与运行</h1>
+<h1 id="vllm">vLLM 安装与运行</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Model">Model</a> / <a href="../../../../文章/?category=Inference&amp;project=Model">推理</a> / <a href="../../../../文章/?type=Tutorial">教程</a></div><div class="tag-list"><a href="../../../../文章/?tag=vLLM">#vLLM</a><a href="../../../../文章/?tag=Qwen">#Qwen</a><a href="../../../../文章/?tag=%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2">#模型部署</a><a href="../../../../文章/?tag=WSL2">#WSL2</a></div></nav>
 <p>在 Windows 11 + WSL2 + NVIDIA GPU 环境中安装 vLLM，并以 OpenAI 兼容 API 方式运行 <code>Qwen/Qwen3-4B</code>。</p>
 <p>本文记录当前设备的实际环境和可复现的操作步骤。具体的改造对比、异常注入和性能指标见 <a href="../%E5%AE%9E%E9%AA%8C/2.1_vLLM%E6%94%B9%E9%80%A0%E5%AE%9E%E9%AA%8C/">vLLM 改造实验</a>。</p>
 <h2 id="1">1 最终架构</h2>
@@ -6680,13 +6728,16 @@ vllm：只实现 vLLM HTTP 推理路径
 <li>在 <code>vllm</code> 分支把模型边界替换为 HTTP 客户端。</li>
 <li>恢复 <code>POST /chat</code> 端到端测试。</li>
 <li>按 <a href="../%E5%AE%9E%E9%AA%8C/2.1_vLLM%E6%94%B9%E9%80%A0%E5%AE%9E%E9%AA%8C/">vLLM 改造实验</a> 记录正确性、延迟、吞吐和异常恢复结果。</li>
-</ol>
+</ol><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../1.1_Qwen3%20%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/">Qwen3 学习路线</a></li><li><a href="../1.3_Qwen3%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B/">Qwen3 快速上手</a></li><li><a href="../%E5%AE%9E%E9%AA%8C/2.1_vLLM%E6%94%B9%E9%80%A0%E5%AE%9E%E9%AA%8C/">vLLM 改造实验</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

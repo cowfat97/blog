@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5827,6 +5848,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../../about/" class="md-nav__link">
         
   
@@ -6509,7 +6557,7 @@
   
 
 
-<h1 id="agent">Agent 任务模式路由与长链路升级实验</h1>
+<h1 id="agent">Agent 任务模式路由与长链路升级实验</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../../../文章/?project=Agent">Agent</a> / <a href="../../../../../../文章/?category=Planning&amp;project=Agent">规划</a> / <a href="../../../../../../文章/?type=Experiment">实验</a></div><div class="tag-list"><a href="../../../../../../文章/?tag=ReAct">#ReAct</a><a href="../../../../../../文章/?tag=%E4%BB%BB%E5%8A%A1%E8%B7%AF%E7%94%B1">#任务路由</a><a href="../../../../../../文章/?tag=%E4%BB%BB%E5%8A%A1%E8%A7%84%E5%88%92">#任务规划</a></div></nav>
 <h2 id="_1">实验背景</h2>
 <p>当前 <code>vllm_chat.py</code> 对所有请求使用同一条 ReAct 链路，并通过：</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
@@ -7045,13 +7093,16 @@ temperature=0.3
 <li>Goal → Mission 是否具备自动升级条件，还是继续要求用户确认？</li>
 </ol>
 <h2 id="_23">当前阶段</h2>
-<p>当前仅完成实验设计，尚未修改 <code>vllm_chat.py</code>，也尚未运行模式分类或升级实验。</p>
+<p>当前仅完成实验设计，尚未修改 <code>vllm_chat.py</code>，也尚未运行模式分类或升级实验。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../../../Agent/AgentPatterns/">Agent 五种模式</a></li><li><a href="../3.3_Checkpoint%E4%BB%BB%E5%8A%A1%E6%81%A2%E5%A4%8D%E5%AE%9E%E9%AA%8C/">Agent Checkpoint 任务恢复实验</a></li><li><a href="../../../../Agent/%E6%84%8F%E5%9B%BE%E8%AF%86%E5%88%AB/">意图识别</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

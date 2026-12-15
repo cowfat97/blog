@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5385,6 +5406,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5593,7 +5641,7 @@
   
 
 
-<h1 id="_1">线程状态</h1>
+<h1 id="_1">线程状态</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Archive">Archive</a> / <a href="../../../../文章/?category=Java&amp;project=Archive">Java</a> / <a href="../../../../文章/?type=Theory">原理</a></div><div class="tag-list"><a href="../../../../文章/?tag=%E5%A4%9A%E7%BA%BF%E7%A8%8B">#多线程</a><a href="../../../../文章/?tag=%E7%BA%BF%E7%A8%8B%E7%8A%B6%E6%80%81">#线程状态</a><a href="../../../../文章/?tag=%E7%BA%BF%E7%A8%8B%E8%B0%83%E5%BA%A6">#线程调度</a></div></nav>
 <div class="toc">
 <ul>
 <li><a href="#_1">线程状态</a><ul>
@@ -5653,13 +5701,16 @@
   1. 其他阻塞情况：
     除了上述几种常见的阻塞情况外，线程还可能因为其他原因进入阻塞状态。例如，线程可能调用Thread.sleep(long)方法使自身休眠一段时间，在这段时间内线程会进入阻塞状态。
     另外，当线程使用某些高级并发工具（如Semaphore、CountDownLatch、CyclicBarrier等）时，也可能会因为等待这些工具的状态改变而进入阻塞状态。</p>
-<p>线程的阻塞状态并不是一种永久性的状态。一旦导致阻塞的原因消失或满足了一定的条件（如获得了锁、I/O操作完成、等待时间超时等），线程就会从阻塞状态返回到就绪状态，并有机会再次被线程调度器选中以继续执行。因此，在设计和编写多线程程序时，合理处理线程的阻塞状态对于确保程序的正确性和性能至关重要。</p>
+<p>线程的阻塞状态并不是一种永久性的状态。一旦导致阻塞的原因消失或满足了一定的条件（如获得了锁、I/O操作完成、等待时间超时等），线程就会从阻塞状态返回到就绪状态，并有机会再次被线程调度器选中以继续执行。因此，在设计和编写多线程程序时，合理处理线程的阻塞状态对于确保程序的正确性和性能至关重要。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../%E9%9B%86%E5%90%88/HashMap%20%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E5%90%97%EF%BC%9F/">HashMap线程安全吗？</a></li><li><a href="../%E7%BA%BF%E7%A8%8B%E5%88%9B%E5%BB%BA/">线程创建</a></li><li><a href="../%E7%BA%BF%E7%A8%8B%E6%B1%A0%E9%98%9F%E5%88%97/">线程队列</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

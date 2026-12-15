@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5818,6 +5839,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../about/" class="md-nav__link">
         
   
@@ -6475,7 +6523,7 @@
   
 
 
-<h1 id="vllm">vLLM 改造实验</h1>
+<h1 id="vllm">vLLM 改造实验</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../../文章/?project=Model">Model</a> / <a href="../../../../../文章/?category=Inference&amp;project=Model">推理</a> / <a href="../../../../../文章/?type=Experiment">实验</a></div><div class="tag-list"><a href="../../../../../文章/?tag=vLLM">#vLLM</a><a href="../../../../../文章/?tag=%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2">#模型部署</a><a href="../../../../../文章/?tag=%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA">#结构化输出</a><a href="../../../../../文章/?tag=JSON+Schema">#JSON Schema</a></div></nav>
 <h2 id="_1">实验目的</h2>
 <p>将当前 <code>Transformers + Outlines</code> 与 FastAPI 同进程的本地推理方式，改造为业务服务与 vLLM 推理服务分离的架构。</p>
 <p>本实验重点回答：</p>
@@ -7306,13 +7354,16 @@ vLLM 启动命令：
 <li>依次替换为 Qwen3-4B 和 Qwen3-8B-AWQ，复用完整测试集。</li>
 <li>根据质量、延迟、显存和并发结果确定默认模型。</li>
 <li>数据达标后，再清理 Windows 业务环境中不再需要的模型推理依赖。</li>
-</ol>
+</ol><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../2.4_vLLM%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA%E7%A8%B3%E5%AE%9A%E6%80%A7%E5%AE%9E%E9%AA%8C/">vLLM 结构化输出稳定性实验</a></li><li><a href="../../2.1_vLLM%E5%AE%89%E8%A3%85%E4%B8%8E%E8%BF%90%E8%A1%8C/">vLLM 安装与运行</a></li><li><a href="../../1.1_Qwen3%20%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/">Qwen3 学习路线</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

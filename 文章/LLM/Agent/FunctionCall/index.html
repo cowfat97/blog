@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5418,6 +5439,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5659,7 +5707,7 @@
   
 
 
-<h1 id="function-call">Function Call</h1>
+<h1 id="function-call">Function Call</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Agent">Agent</a> / <a href="../../../../文章/?category=Tool&amp;project=Agent">工具</a> / <a href="../../../../文章/?type=Theory">原理</a></div><div class="tag-list"><a href="../../../../文章/?tag=Function+Calling">#Function Calling</a><a href="../../../../文章/?tag=%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8">#工具调用</a></div></nav>
 <h2 id="function-call_1">为什么需要 Function Call？</h2>
 <p>LLM 只能输出文本，不能执行。遇上"今天北京天气怎么样"，模型要么编造（幻觉），要么说"我没有实时数据"。</p>
 <p>Function Call 给了它第三种选择：输出一个结构化指令，让外部代码代为执行。</p>
@@ -5809,13 +5857,16 @@ Function Call：{"name": "get_weather", "arguments": {"city": "北京"}}  ← �
 
 <span class="c1"># 方式 B：invoke 直接传参 — 仅当次有效</span>
 <span class="n">llm</span><span class="o">.</span><span class="n">invoke</span><span class="p">(</span><span class="n">messages</span><span class="p">,</span> <span class="n">tools</span><span class="o">=</span><span class="n">tools</span><span class="p">)</span>
-</code></pre></div>
+</code></pre></div><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../MCP/">MCP（Model Context Protocol）</a></li><li><a href="../../Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.2_%E5%B7%A5%E5%85%B7%E6%B2%99%E7%AE%B1%E5%AE%9E%E9%AA%8C/">Agent 工具沙箱实验</a></li><li><a href="../../Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.4_%E7%BB%9F%E4%B8%80%E5%B7%A5%E5%85%B7%E8%BE%93%E5%87%BA%E4%B8%8E%E4%B8%8A%E4%B8%8B%E6%96%87%E9%A2%84%E7%AE%97%E5%AE%9E%E9%AA%8C/">Agent 统一工具输出与上下文预算实验</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

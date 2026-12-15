@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5490,6 +5511,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5803,7 +5851,7 @@
   
 
 
-<h1 id="mcpmodel-context-protocol">MCP（Model Context Protocol）</h1>
+<h1 id="mcpmodel-context-protocol">MCP（Model Context Protocol）</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Agent">Agent</a> / <a href="../../../../文章/?category=Tool&amp;project=Agent">工具</a> / <a href="../../../../文章/?type=Theory">原理</a></div><div class="tag-list"><a href="../../../../文章/?tag=MCP">#MCP</a><a href="../../../../文章/?tag=%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8">#工具调用</a><a href="../../../../文章/?tag=Function+Calling">#Function Calling</a></div></nav>
 <h2 id="_1">背景</h2>
 <p>使用 Function Call 时，每个工具都需要手动编写描述（Schema），每个 AI 平台都要重写一遍。如果有 N 个 AI 平台 × M 个工具，就是 N×M 倍的工作量。</p>
 <p>MCP 解决的就是"统一插件接口"——工具提供一次，所有 AI 平台通用。</p>
@@ -5965,13 +6013,16 @@ MCP Server (工具提供者)
 <ul>
 <li><code>langchain_mcp_adapters</code> — 标准 MCP 客户端适配器，直接用 <code>load_mcp_tools(session)</code> 加载</li>
 <li><code>python_a2a</code> — 额外封装了一层，<code>MCPClient</code> + <code>to_langchain_tool</code> 使用更简洁</li>
-</ul>
+</ul><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../FunctionCall/">Function Call</a></li><li><a href="../../Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.2_%E5%B7%A5%E5%85%B7%E6%B2%99%E7%AE%B1%E5%AE%9E%E9%AA%8C/">Agent 工具沙箱实验</a></li><li><a href="../../Qwen/%E5%AE%9E%E9%AA%8C/Agent/3.4_%E7%BB%9F%E4%B8%80%E5%B7%A5%E5%85%B7%E8%BE%93%E5%87%BA%E4%B8%8E%E4%B8%8A%E4%B8%8B%E6%96%87%E9%A2%84%E7%AE%97%E5%AE%9E%E9%AA%8C/">Agent 统一工具输出与上下文预算实验</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

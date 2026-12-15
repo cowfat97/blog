@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5370,6 +5391,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../about/" class="md-nav__link">
         
   
@@ -5579,7 +5627,7 @@
   
 
 
-<h1 id="_1">对话控制实验</h1>
+<h1 id="_1">对话控制实验</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../../文章/?project=Model">Model</a> / <a href="../../../../../文章/?category=Inference&amp;project=Model">推理</a> / <a href="../../../../../文章/?type=Experiment">实验</a></div><div class="tag-list"><a href="../../../../../文章/?tag=Qwen">#Qwen</a><a href="../../../../../文章/?tag=%E5%A4%9A%E8%BD%AE%E5%AF%B9%E8%AF%9D">#多轮对话</a><a href="../../../../../文章/?tag=%E6%8E%A8%E7%90%86%E5%8F%82%E6%95%B0">#推理参数</a></div></nav>
 <p>三个小实验都在 messages 上做文章，模型加载同 01_quick_start.py（<a href="../../1.3_Qwen3%20%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B/">快速上手</a>）。</p>
 <h2 id="1">1 多轮对话：模型「记得」上文吗</h2>
 <div class="highlight"><pre><span></span><code><span class="n">messages</span> <span class="o">=</span> <span class="p">[</span>
@@ -5602,13 +5650,16 @@
 <div class="highlight"><pre><span></span><code><span class="p">{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"system"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"你是毒舌评论员，说话尖刻但有趣"</span><span class="p">}</span>
 </code></pre></div>
 <p>再问「评价一下今天的天气」，对比加 / 不加 system 的输出语气。</p>
-<p>注意：system 必须放 messages 第一位，模型才把它当全局人设，而不是普通对话内容。</p>
+<p>注意：system 必须放 messages 第一位，模型才把它当全局人设，而不是普通对话内容。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../1.4_Qwen3%20%E5%8F%82%E6%95%B0%E6%B1%87%E6%80%BB/">Qwen3 参数汇总</a></li><li><a href="../../../Agent/2.4_%E6%8E%A8%E7%90%86%E5%8F%82%E6%95%B0%E4%BB%8B%E7%BB%8D/">2.4 大模型推理参数的介绍*</a></li><li><a href="../../1.1_Qwen3%20%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/">Qwen3 学习路线</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

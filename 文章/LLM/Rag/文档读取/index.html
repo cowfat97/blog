@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5551,6 +5572,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5925,7 +5973,7 @@
   
 
 
-<h1 id="_1">文档读取</h1>
+<h1 id="_1">文档读取</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Agent">Agent</a> / <a href="../../../../文章/?category=Memory&amp;project=Agent">记忆</a> / <a href="../../../../文章/?type=Tutorial">教程</a></div><div class="tag-list"><a href="../../../../文章/?tag=RAG">#RAG</a><a href="../../../../文章/?tag=%E6%96%87%E6%A1%A3%E8%AF%BB%E5%8F%96">#文档读取</a><a href="../../../../文章/?tag=%E6%96%87%E6%A1%A3%E5%A4%84%E7%90%86">#文档处理</a></div></nav>
 <h2 id="what">What — 是什么</h2>
 <p>文档读取是 RAG 的第一道关卡。把任意格式的文件（PDF、Word、Markdown、PPT、Excel、图片）转成带类型标签的结构化内容单元，供下游切分模块使用。</p>
 <p>核心思路：<strong>策略模式</strong>——每种文件格式一个独立的加载器，通过扩展名自动分发，互不耦合。新增格式只需写一个新加载器并注册，不改任何现有代码。</p>
@@ -6209,13 +6257,16 @@
 <td>RapidOCR (rapidocr_paddle → rapidocr_onnxruntime 自动回退)</td>
 </tr>
 </tbody>
-</table>
+</table><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../%E6%96%87%E6%A1%A3%E5%88%86%E5%9D%97/">文档分块</a></li><li><a href="../../Agent/3.2_LangChain%E9%A1%B9%E7%9B%AE%E5%AE%9E%E6%88%98/">3.2 LangChain项目实战</a></li><li><a href="../../Agent/3.3_%E4%BC%81%E4%B8%9A%E5%91%98%E5%B7%A5%E6%89%8B%E5%86%8C%E9%97%AE%E7%AD%94%E7%B3%BB%E7%BB%9F/">3.3 LangChain企业员工手册问答系统</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

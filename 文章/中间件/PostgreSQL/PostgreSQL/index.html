@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5507,6 +5528,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5837,7 +5885,7 @@
   
 
 
-<h1 id="postgresql">PostgreSQL</h1>
+<h1 id="postgresql">PostgreSQL</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Archive">Archive</a> / <a href="../../../../文章/?category=%E6%95%B0%E6%8D%AE%E5%BA%93&amp;project=Archive">数据库</a> / <a href="../../../../文章/?type=Tutorial">教程</a></div><div class="tag-list"><a href="../../../../文章/?tag=PostgreSQL">#PostgreSQL</a><a href="../../../../文章/?tag=pgvector">#pgvector</a><a href="../../../../文章/?tag=%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2">#向量检索</a></div></nav>
 <h2 id="what">What — 是什么</h2>
 <p>开源关系型数据库。Ingres 演化，30+ 年历史。MySQL 是"够用就好"，PG 是"做对"——标准兼容、扩展性强。</p>
 <div class="highlight"><pre><span></span><code>PG vs MySQL 一句话：
@@ -6023,13 +6071,16 @@ Nested Loop / Hash Join / Merge Join（连表方式）
 <h3 id="pg-vacuum">PG 的 VACUUM 是干什么的？</h3>
 <p>清理被 UPDATE/DELETE 标记过期的旧行、回收空间、更新统计信息。长时间不 VACUUM 的表会膨胀（死行占空间）和事务 ID 回卷风险。PG 13+ 有 autovacuum 自动执行。</p>
 <h3 id="pgvector-ivfflat">pgvector 的 IVFFlat 原理？</h3>
-<p>K-means 聚类，查询时只搜最近的 <code>probe</code>（默认 1）个中心对应的向量组。list 值 ≈ sqrt(总行数)。牺牲一点精度换速度——和 Milvus 的 IVF_FLAT 同思想。</p>
+<p>K-means 聚类，查询时只搜最近的 <code>probe</code>（默认 1）个中心对应的向量组。list 值 ≈ sqrt(总行数)。牺牲一点精度换速度——和 Milvus 的 IVF_FLAT 同思想。</p><aside class="related-notes" data-search-exclude><h2>相关文章</h2><ul><li><a href="../../../LLM/Rag/RAG/">为什么会有RAG？</a></li><li><a href="../../../LLM/Rag/%E6%96%87%E6%A1%A3%E5%90%91%E9%87%8F%E5%8C%96/">文档向量化（Embedding）</a></li></ul></aside>
 
 
 
 
 
 
+
+  
+  
 
 
 

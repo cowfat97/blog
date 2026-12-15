@@ -53,6 +53,8 @@
     
       <link rel="stylesheet" href="../../../../_components/site.css">
     
+      <link rel="stylesheet" href="../../../../_components/taxonomy.css">
+    
     <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -275,6 +277,25 @@
     
   
   专题
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  标签
 
       </a>
     </li>
@@ -5346,6 +5367,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../%E6%A0%87%E7%AD%BE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    标签
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../about/" class="md-nav__link">
         
   
@@ -5515,7 +5563,7 @@
   
 
 
-<h1 id="_1">序列标注任务</h1>
+<h1 id="_1">序列标注任务</h1><nav class="article-meta" aria-label="文章分类和标签"><div><a href="../../../../文章/?project=Model">Model</a> / <a href="../../../../文章/?category=Training&amp;project=Model">训练</a> / <a href="../../../../文章/?type=Theory">原理</a></div><div class="tag-list"><a href="../../../../文章/?tag=%E5%BA%8F%E5%88%97%E6%A0%87%E6%B3%A8">#序列标注</a><a href="../../../../文章/?tag=%E5%91%BD%E5%90%8D%E5%AE%9E%E4%BD%93%E8%AF%86%E5%88%AB">#命名实体识别</a></div></nav>
 <h2 id="_2">基本概念</h2>
 <p>序列标注任务就是给一个序列，对序列中的每个位置预测一个标签</p>
 <p>例如针对实体识别任务，需要抽取出一个句子中包含有哪些实体，实体通常指定义的一个特殊关键词，例如<strong>地点、人名、机构名称</strong>等，针对NER任务有多种标注方式，这里采用BIO进行标注进行说明，其中“B”表示实体开始，“I”表示实体内部，“O”表示其他不是实体的部分。</p>
@@ -5774,6 +5822,9 @@ O
 
 
 
+
+  
+  
 
 
 
